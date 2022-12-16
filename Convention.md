@@ -1,2 +1,2 @@
-## Convention
-### Git
+# Convention
+## Git
