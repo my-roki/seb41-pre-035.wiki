@@ -1,4 +1,2 @@
-# Convention
-## Git
-### Commit
-### Pull request
+## Convention
+### Git
