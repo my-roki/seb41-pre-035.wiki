@@ -1,0 +1,1 @@
+[Screen definition](https://github.com/codestates-seb/seb41_pre_035/wiki/Screen-definition)
