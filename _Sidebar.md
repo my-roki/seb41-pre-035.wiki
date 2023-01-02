@@ -1,1 +1,1 @@
-[Screen definition](https://github.com/codestates-seb/seb41_pre_035/wiki/Screen-definition)
+**[Screen definition]**(https://docs.google.com/spreadsheets/d/1CpSVbi0aO6s41gE_DpaRJthY2ZmFeCzh5zPPG37o-wo/edit#gid=0)
