@@ -1,1 +1,1 @@
-**[Screen definition]**(https://docs.google.com/spreadsheets/d/1CpSVbi0aO6s41gE_DpaRJthY2ZmFeCzh5zPPG37o-wo/edit#gid=0)
+[**Screen definition**](https://docs.google.com/spreadsheets/d/1CpSVbi0aO6s41gE_DpaRJthY2ZmFeCzh5zPPG37o-wo/edit#gid=0)
